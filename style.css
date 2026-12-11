@@ -622,3 +622,159 @@ footer {
   position: relative;
   top: 40px;
 }
+
+/* ===== AJUSTES PARA CELULAR ===== */
+@media (max-width: 820px) {
+  body {
+    font-size: 16px;
+  }
+  .wrap {
+    padding: 0 18px;
+  }
+
+  /* topo */
+  header .wrap {
+    height: 58px;
+  }
+  .logo {
+    font-size: 20px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  header .btn {
+    padding: 8px 14px !important;
+    font-size: 14px !important;
+    box-shadow: 3px 3px 0 var(--linha) !important;
+  }
+
+  /* abertura */
+  .hero {
+    padding: 16px 0 40px;
+    gap: 8px;
+  }
+  .palco svg {
+    max-width: 250px;
+  }
+  .selo {
+    width: 72px;
+    height: 72px;
+    font-size: 12px;
+    right: 4%;
+  }
+  .hero h1 {
+    font-size: clamp(34px, 11vw, 60px);
+  }
+  .hero p {
+    top: 0;
+    margin: 18px 0 24px;
+  }
+  .hero .acoes {
+    top: 0;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hero .acoes .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* letreiro */
+  .letreiro {
+    margin: 0 -10px;
+  }
+  .trilho span {
+    font-size: 20px;
+    padding: 0 16px;
+  }
+
+  /* seções */
+  section {
+    padding: 56px 0;
+  }
+  .titulo {
+    font-size: clamp(34px, 10vw, 48px);
+  }
+  .sub {
+    margin-bottom: 24px;
+  }
+
+  /* filtros rolam para o lado em uma linha só */
+  .filtros {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -18px 24px;
+    padding: 4px 18px 12px;
+    scrollbar-width: none;
+  }
+  .filtros::-webkit-scrollbar {
+    display: none;
+  }
+  .filtros button {
+    flex: none;
+    white-space: nowrap;
+  }
+
+  /* cards em uma coluna */
+  .grade {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .card {
+    padding: 20px;
+    box-shadow: 4px 4px 0 var(--linha);
+  }
+  .card .emoji {
+    font-size: 52px;
+  }
+  .card h3 {
+    font-size: 24px;
+  }
+
+  /* sobre */
+  .sobre {
+    gap: 32px;
+  }
+  .numeros {
+    gap: 12px;
+  }
+  .num {
+    padding: 16px 10px;
+  }
+  .num b {
+    font-size: 38px;
+  }
+
+  /* final */
+  .info {
+    flex-direction: column;
+    gap: 10px;
+    margin: 24px 0 32px;
+  }
+  .botoes {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .botoes .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* sacola */
+  #sacola {
+    right: 14px;
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+}
+
+/* telas sem mouse: desliga efeitos de hover que "grudam" ao tocar */
+@media (hover: none) {
+  .btn:hover,
+  .filtros button:hover,
+  .num:hover {
+    transform: none;
+  }
+  .card:hover {
+    box-shadow: 4px 4px 0 var(--linha);
+  }
+}
